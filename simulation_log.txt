@@ -1,0 +1,5 @@
+Admin, members, and activities created.
+Admin added members and activities.
+Selected member: Anna Rossi
+Anna Rossi enrolled in Yoga and cancelled Tennis.
+Club info displayed.
